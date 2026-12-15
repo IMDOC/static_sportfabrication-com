@@ -6,32 +6,27 @@
     {
       "name": "Fabrication",
       "slug": "fabrication",
-      "count": 0
+      "count": 16
     },
     {
       "name": "Technologie Textile",
       "slug": "technologie-textile",
-      "count": 0
+      "count": 11
     },
     {
       "name": "Guides d'Approvisionnement",
       "slug": "guides-approvisionnement",
-      "count": 1
+      "count": 19
     },
     {
       "name": "Catégories de Vêtements de Sport",
       "slug": "categories-vetements-sport",
-      "count": 0
+      "count": 27
     },
     {
       "name": "Tendances du Secteur",
       "slug": "tendances-secteur",
-      "count": 0
-    },
-    {
-      "name": "Category object (1)",
-      "slug": "category-object-1",
-      "count": 79
+      "count": 7
     }
   ],
   "latestUpdate": "2026-09-03"
