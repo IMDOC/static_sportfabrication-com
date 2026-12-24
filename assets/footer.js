@@ -6,11 +6,11 @@
     configFile: '/assets/footer-config.json',
 
     company: {
-      logo: '/assets/images/logo.svg',
-      name: 'Berun Active Wear',
-      description: 'Custom activewear and sportswear manufacturer offering one-stop OEM/ODM production for global brands.',
+      logo: 'https://img.berunactivewear.com/assets/images/logo.svg',
+      name: 'Sport Fabrication',
+      description: 'Fabricant de vêtements de sport et d\'activewear sur mesure : production OEM/ODM pour marques mondiales, distributeurs et entreprises de marque blanche. MOQ, échantillons, QC et documents de conformité partagés lors du RFQ.',
       socialLinks: [
-        { icon: 'linkedin', url: 'https://www.linkedin.com/company/berun-active-wear', label: 'LinkedIn' }
+        { icon: 'linkedin', url: 'https://www.linkedin.com/company/sport-fabrication', label: 'LinkedIn' }
       ]
     },
 
@@ -33,8 +33,8 @@
 
     contact: {
       title: 'Contact',
-      email: 'sales@berunactivewear.com',
-      phone: '+86-138-0000-7212',
+      email: 'sales@sportfabrication.com',
+      phone: '+86-159-0277-8636',
       address: 'Guangzhou, China',
       hours: 'Lun-Ven 9h-18h (GMT+8)'
     },

@@ -6,14 +6,14 @@
     configFile: '/assets/topbar-config.json',
 
     socialLinks: [
-      { icon: 'linkedin', url: 'https://www.linkedin.com/company/berun-active-wear', label: 'LinkedIn' }
+      { icon: 'linkedin', url: 'https://www.linkedin.com/company/sport-fabrication', label: 'LinkedIn' }
     ],
 
     message: 'Vêtements de Sport Personnalisés OEM/ODM | 12 lignes de production | Fichiers QC disponibles lors du RFQ',
 
     contacts: {
-      phone: '+86-138-0000-7212',
-      email: 'sales@berunactivewear.com'
+      phone: '+86-159-0277-8636',
+      email: 'sales@sportfabrication.com'
     },
 
     backgroundColor: '#1F2937',

@@ -3,13 +3,13 @@
 
   const defaultConfig = {
 
-    contactsFile: 'assets/whatsapp-contacts.json',
+    contactsFile: '/assets/whatsapp-contacts.json',
 
     contacts: [
       {
         name: 'Ventes',
         title: 'Équipe Commerciale',
-        phone: '8613800007212',
+        phone: '8615902778636',
         avatar: '',
         message: 'Bonjour, je suis intéressé(e) par vos services OEM/ODM de vêtements de sport personnalisés.'
       }
