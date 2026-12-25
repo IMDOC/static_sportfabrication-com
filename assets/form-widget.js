@@ -70,8 +70,8 @@
       sub: 'Envoyez votre fiche technique et nous revenons sous deux jours ouvrés avec un découpage du MOQ par taille, un calendrier d\'échantillonnage et un devis FOB.',
       nameLabel: 'Nom complet', namePlaceholder: 'Votre nom complet',
       emailLabel: 'E-mail', emailPlaceholder: 'vous@entreprise.com',
-      phoneLabel: 'Téléphone / WhatsApp', phonePlaceholder: '+33 6 00 00 00 00',
-      msgLabel: 'Message', msgPlaceholder: 'Décrivez votre projet — produit, quantités, délais, statut de la fiche technique.',
+      phoneLabel: 'Téléphone / WhatsApp (facultatif)', phonePlaceholder: '+33 6 00 00 00 00',
+      msgLabel: 'Message', msgPlaceholder: 'Dites-nous ce qu\'il vous faut, combien et pour quand',
       button: 'Envoyer ma demande',
       sideKicker: 'Transmission du RFQ', sideHeading: 'Ce que notre équipe vérifie avant de répondre',
       sideText: 'La première réponse doit vous aider à décider si cette usine mérite un appel d\'approvisionnement plus approfondi.',
@@ -272,8 +272,8 @@
             '<input class="fw-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
             '<div class="fw-fields">' +
               '<div class="fw-field">' +
-                '<label class="fw-label" for="' + uid + '-name">' + escapeHtml(t.nameLabel) + ' <span class="fw-req">*</span></label>' +
-                '<input class="fw-input" type="text" id="' + uid + '-name" name="name" required placeholder="' + escapeAttr(t.namePlaceholder) + '">' +
+                '<label class="fw-label" for="' + uid + '-name">' + escapeHtml(t.nameLabel) + '</label>' +
+                '<input class="fw-input" type="text" id="' + uid + '-name" name="name" placeholder="' + escapeAttr(t.namePlaceholder) + '">' +
               '</div>' +
               '<div class="fw-field">' +
                 '<label class="fw-label" for="' + uid + '-email">' + escapeHtml(t.emailLabel) + ' <span class="fw-req">*</span></label>' +
@@ -355,6 +355,7 @@
         domain: location.hostname,
         form_type: 'inquiry',
         page_url: location.href,
+        page_title: document.title,
         honeypot: '',
         submission_time: Math.floor((Date.now() - loadedAt) / 1000),
         form_data: {}

@@ -281,10 +281,10 @@
 <p style="font-size:0.85rem;color:#666;margin-bottom:14px;">Envoyez vos spécifications — nous vous répondons avec un devis usine direct sous 24 heures.</p>
 <form class="inquiry-form" id="articleInquiryForm" style="display:flex;flex-direction:column;gap:10px;">
 <input autocomplete="off" name="website" style="display:none" tabindex="-1" type="text"/>
-<input class="form-control" name="name" placeholder="Votre nom *" required="" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;" type="text"/>
+<input class="form-control" name="name" placeholder="Votre nom" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;" type="text"/>
 <input class="form-control" name="email" placeholder="E-mail *" required="" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;" type="email"/>
-<input class="form-control" name="company" placeholder="Société / Marque" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;" type="text"/>
-<textarea class="form-control" name="message" placeholder="Que souhaitez-vous produire ? (tissu, MOQ, délai)" rows="3" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;resize:vertical;"></textarea>
+<input class="form-control" name="phone" placeholder="Téléphone / WhatsApp (facultatif)" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;" type="tel"/>
+<textarea class="form-control" name="message" placeholder="Dites-nous ce qu'il vous faut, combien et pour quand *" required rows="3" style="padding:8px 12px;border:1px solid #dee2e6;border-radius:6px;font-size:0.9rem;resize:vertical;"></textarea>
 <button style="background:#1F2937;color:#fff;border:none;border-radius:6px;padding:10px;font-weight:600;cursor:pointer;" type="submit">Demander un devis</button>
 </form>
 <script>
@@ -304,10 +304,11 @@
           body: JSON.stringify({
             domain: 'sportfabrication.com',
             form_type: 'inquiry',
-            form_data: { name: f.name.value, email: f.email.value, company: f.company.value, message: f.message.value },
+            form_data: { name: f.name.value, email: f.email.value, phone: f.phone.value, message: f.message.value },
             honeypot: f.website.value,
             submission_time: Math.floor((Date.now() - loaded)/1000),
             page_url: location.href,
+            page_title: document.title,
           })
         });
         var d = await r.json();
@@ -326,7 +327,7 @@
 <!-- Footer plugin -->
 <div id="footer-container"></div>
 <script defer="" src="/assets/footer.js"></script>
-<script defer="" src="/assets/form-widget.js"></script>
+<script defer="" src="/assets/form-widget.js?v=2"></script>
 <!-- WhatsApp Widget -->
 <script>
     window.WhatsAppWidgetConfig = {
