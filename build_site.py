@@ -734,6 +734,7 @@ CATEGORY_PAGE_TEMPLATE = '''<!DOCTYPE html>
 </script>
 <script src="/assets/footer.js"></script>
 
+<script defer src="/assets/track.js" data-website-id="7fd6f60d-267d-43fe-ab09-42630ef4100f" data-site-key="CJajpBXtPa9FMdR5loUbcE1C"></script>
 </body>
 </html>
 '''
@@ -845,6 +846,7 @@ TAG_PAGE_TEMPLATE = '''<!DOCTYPE html>
 </script>
 <script src="/assets/footer.js"></script>
 
+<script defer src="/assets/track.js" data-website-id="7fd6f60d-267d-43fe-ab09-42630ef4100f" data-site-key="CJajpBXtPa9FMdR5loUbcE1C"></script>
 </body>
 </html>
 '''
