@@ -652,7 +652,7 @@
     .spec-grid > *:nth-child(n+4) { grid-column: span 3; }
     .custom-grid > * { grid-column: span 2; }
     .custom-grid > *:nth-child(n+4) { grid-column: span 3; }
-    @media (max-width: 760px) { .spec-grid, .custom-grid { grid-template-columns: 1fr; } .spec-grid > *, .custom-grid > * { grid-column: auto; } }
+    @media (max-width: 760px) { .spec-grid, .custom-grid { grid-template-columns: 1fr; } .spec-grid > *, .custom-grid > *, .spec-grid > *:nth-child(n+4), .custom-grid > *:nth-child(n+4) { grid-column: auto; min-width: 0; } .section-h2 { overflow-wrap: break-word; } }
     /* athleisure application scenes */
     .scene-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px,1.6vw,22px); }
     .scene-card { margin:0; background:#fff; border:1px solid var(--color-border, rgba(15,31,30,.1)); border-radius:12px; overflow:hidden; }

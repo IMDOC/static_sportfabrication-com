@@ -322,7 +322,8 @@
     .ft__im img{width:100%;height:100%;object-fit:cover}
     .ft__meta{margin-top:18px;display:flex;flex-direction:column;gap:10px;font-size:.875rem;color:#1f2937;line-height:1.55}
     .ft__meta strong{color:#111D1B;font-weight:700}
-    @media(max-width:767px){.ft{grid-template-columns:1fr}.ft__tbl{font-size:.8125rem}.ft__tbl th,.ft__tbl td{padding:10px 12px}}
+    @media(max-width:991px){.ft__tblw{overflow-x:auto;-webkit-overflow-scrolling:touch}}
+    @media(max-width:767px){.ft{grid-template-columns:minmax(0,1fr)}.ft__tbl{font-size:.8125rem}.ft__tbl th,.ft__tbl td{padding:10px 12px}}
 
     /* S5 Pain → Solution zigzag (ops-row pattern) */
     .ops{display:flex;flex-direction:column;gap:clamp(24px,4vw,44px)}
@@ -748,7 +749,7 @@
         </div>
         <div class="ft rv">
           <div>
-            <table class="ft__tbl">
+            <div class="ft__tblw"><table class="ft__tbl">
               <thead>
                 <tr><th>Tier</th><th>GSM</th><th>Teneur en spandex</th><th>Élasticité</th><th>Évacuation</th><th>Cas d'usage</th></tr>
               </thead>
@@ -757,7 +758,7 @@
                 <tr><td><strong>Mid-weight</strong></td><td>220&ndash;260</td><td>14&ndash;18 % spandex</td><td>55 %+ quatre directions</td><td>High</td><td>Vinyasa, pratique générale, port toute la journée</td></tr>
                 <tr><td><strong>Lightweight</strong></td><td>180&ndash;200</td><td>8&ndash;14 % spandex</td><td>45 %+ quatre directions</td><td>Max</td><td>Hot yoga, ligne d'été, couches respirantes</td></tr>
               </tbody>
-            </table>
+            </table></div>
             <div class="ft__meta">
               <p><strong>Filatures partenaires :</strong> Eclat Textile &middot; Formosa Taffeta &middot; Brookwood Performance. Les trois certifiées OEKO-TEX Standard 100 au niveau de la filature.</p>
               <p><strong>Options de traitement :</strong> finition anti-humidité &middot; finition antibactérienne &middot; UV-50+ sur demande.</p>
