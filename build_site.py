@@ -603,9 +603,9 @@ def render_sidebar(current_type: str, current_slug: str, categories: list[dict],
         <ul class="sidebar-list sidebar-authors">{author_html}</ul>
       </div>
       <div class="sidebar-widget sidebar-cta">
-        <h3>Need a Factory Quote?</h3>
-        <p>MOQ from 100 pcs · OEM & ODM · Global shipping.</p>
-        <a href="/contact-us" class="sidebar-cta-btn">Get Quote <i class="bi bi-arrow-right"></i></a>
+        <h3>Besoin d'un devis usine ?</h3>
+        <p>MOQ dès 100 pièces · OEM et ODM · Livraison mondiale.</p>
+        <a href="/contact-us" class="sidebar-cta-btn">Demander un devis <i class="bi bi-arrow-right"></i></a>
       </div>
     </aside>'''
 

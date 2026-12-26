@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 182 60" width="182" height="60" role="img" aria-label="Sport Fabrication">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="10" width="56" height="40" rx="6" fill="url(#g)"/>
+  <text x="30" y="38" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="22" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.5">SF</text>
+  <text x="70" y="30" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="18" fill="#FFFFFF" letter-spacing="0.5">SPORT</text>
+  <text x="70" y="48" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="11" fill="#EF4444" letter-spacing="2.4">FABRICATION</text>
+</svg>

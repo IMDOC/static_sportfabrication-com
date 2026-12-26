@@ -175,6 +175,7 @@ body {
 .blog-sidebar::-webkit-scrollbar-thumb { background: var(--bp-border); border-radius: 2px; }
 
 .sidebar-widget {
+    flex-shrink: 0;
     background: #fff;
     border: 1px solid var(--bp-border);
     border-radius: var(--bp-radius);

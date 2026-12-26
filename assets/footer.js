@@ -6,7 +6,7 @@
     configFile: '/assets/footer-config.json',
 
     company: {
-      logo: 'https://img.berunactivewear.com/assets/images/logo.svg',
+      logo: '/assets/images/logo-footer.svg',
       name: 'Sport Fabrication',
       description: 'Fabricant de vêtements de sport et d\'activewear sur mesure : production OEM/ODM pour marques mondiales, distributeurs et entreprises de marque blanche. MOQ, échantillons, QC et documents de conformité partagés lors du RFQ.',
       socialLinks: [
@@ -125,15 +125,15 @@
         <div class="ft-proof" aria-label="Vue de l’usine">
           <div class="ft-proof-item">
             <span class="ft-proof-num">2017</span>
-            <span class="ft-proof-label">factory floor since</span>
+            <span class="ft-proof-label">usine depuis</span>
           </div>
           <div class="ft-proof-item">
             <span class="ft-proof-num">12</span>
-            <span class="ft-proof-label">production lines</span>
+            <span class="ft-proof-label">lignes de production</span>
           </div>
           <div class="ft-proof-item">
             <span class="ft-proof-num">QC</span>
-            <span class="ft-proof-label">files shared during RFQ</span>
+            <span class="ft-proof-label">dossiers partagés lors du devis</span>
           </div>
         </div>
         <div class="ft-grid">
