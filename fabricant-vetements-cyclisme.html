@@ -379,7 +379,7 @@
     .stp-dot{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;flex:1}
     .stp-dot__c{position:relative;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--c1),#1E40AF);color:#fff;font-weight:800;font-size:.875rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 8px 18px rgba(29,78,216,.22)}
     .stp-dot--cy .stp-dot__c{animation:cy-ribbon-pulse 4s ease-in-out infinite}
-    .stp-dot--cy .stp-dot__c::after{content:"CYCLING";position:absolute;top:-12px;right:-28px;background:#EF4444;color:#111D1B;font-size:.5625rem;font-weight:800;padding:2px 6px;border-radius:4px;letter-spacing:.05em;box-shadow:0 4px 10px rgba(0,0,0,.18);white-space:nowrap}
+    .stp-dot--cy .stp-dot__c::after{content:"CYCLISME";position:absolute;top:-12px;right:-28px;background:#EF4444;color:#111D1B;font-size:.5625rem;font-weight:800;padding:2px 6px;border-radius:4px;letter-spacing:.05em;box-shadow:0 4px 10px rgba(0,0,0,.18);white-space:nowrap}
     @keyframes cy-ribbon-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
     .stp-dot__l{margin-top:14px;font-size:.75rem;font-weight:700;color:var(--ct);text-align:center;line-height:1.3;max-width:130px}
     .stp-dot__t{margin-top:4px;font-size:.6875rem;color:var(--cm);text-align:center;line-height:1.3}
@@ -388,6 +388,7 @@
     .pn:hover{box-shadow:var(--s1);border-color:rgba(29,78,216,.18)}
     .pn--cy{border-left:4px solid #EF4444}
     .pn--cy::before{content:"SPÉCIFIQUE CYCLISME";position:absolute;top:18px;right:18px;background:#EF4444;color:#111D1B;font-size:.625rem;font-weight:800;padding:4px 10px;border-radius:999px;letter-spacing:.06em}
+    @media(max-width:767px){.pn--cy::before{display:none}}
     .pn--f .pn__t{order:2}.pn--f .pn__m{order:1}
     .pn__t h3{font-size:1.18rem;font-weight:800;color:#111D1B;margin:0 0 10px;line-height:1.25}
     .pn__t h3 small{color:var(--cm);font-weight:500;display:block;font-size:.75rem;margin-top:4px;letter-spacing:.04em}
