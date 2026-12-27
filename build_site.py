@@ -1037,9 +1037,9 @@ def write_sitemap(root: Path, domain: str) -> int:
         url = '/' if slug == 'index' else f'/{slug}'
         add(p, url)
 
-    # Sub-folders: blog/, category/, author/ + landing subdirs (produits/, services/)
-    # 标签页保留、可访问，但不进网站地图（#9657）
-    for sub in ('blog', 'category', 'author', 'produits', 'services'):
+    # Sub-folders: blog/, category/ + landing subdirs (produits/, services/)
+    # 标签页、作者页保留、可访问，但不进网站地图（#9657、#10831 附带 A）
+    for sub in ('blog', 'category', 'produits', 'services'):
         sub_dir = root / sub
         if sub_dir.is_dir():
             for p in sorted(sub_dir.glob('*.html')):
